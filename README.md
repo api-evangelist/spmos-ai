@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Veridical Tech, Inc. develops the StellarPath Memory Operating System (SPMOS) and its product SPM-Polaris, a governed long‑term memory layer for AI agents. The platform provides evidence‑gated recall, deterministic context compression, provenance controls, and signed request receipts, enabling enterprises to integrate memory without exposing underlying models. It offers hosted and local proxy deployments, robust tenant isolation, and detailed audit trails, positioning SPMOS as a secure, transparent memory service for AI applications.
+Veridical Tech, Inc. builds the StellarPath Memory Operating System (SPMOS) and its flagship product SPM‑Polaris, a governed long‑term memory layer designed for AI agents. The service enables evidence‑gated recall, deterministic context compression, and provenance‑controlled data access, while providing signed request receipts for auditability. Enterprises can deploy SPMOS as a hosted cloud service or run it locally via proxy deployments, benefiting from strong tenant isolation, detailed audit trails, and compliance‑ready logging. By offering a transparent, secure memory backend, Veridical Tech helps developers integrate persistent memory into AI applications without exposing underlying model internals, supporting use‑cases from personalized assistants to enterprise knowledge bases.
 
-**Areas:** AI · Memory · Governance · Enterprise · Long-Term
+**Areas:** Artificial Intelligence · Memory · Governance · Enterprise · Long Term
 
 ## Veridical Tech, Inc. on APIs.io
 
 Everything profiled for Veridical Tech, Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/spmos-ai/](https://apis.io/providers/spmos-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (11)
 
 - [Veridical Tech, Inc. Health API](https://apis.io/apis/spmos-ai/spmos-ai-health-api/) — The Health API from Veridical Tech, Inc., for health.
 - [Veridical Tech, Inc. Livez API](https://apis.io/apis/spmos-ai/spmos-ai-livez-api/) — The Livez API from Veridical Tech, Inc., for livez.
@@ -81,6 +81,9 @@ Everything profiled for Veridical Tech, Inc. is published on APIs.io rather than
 - [Veridical Tech, Inc. Responses API](https://apis.io/apis/spmos-ai/spmos-ai-responses-api/) — The Responses API from Veridical Tech, Inc., for responses.
 - [Veridical Tech, Inc. Spm API](https://apis.io/apis/spmos-ai/spmos-ai-spm-api/) — The Spm API from Veridical Tech, Inc., for spm.
 - [Veridical Tech, Inc. .well Known API](https://apis.io/apis/spmos-ai/spmos-ai-well-known-api/) — The .well Known API from Veridical Tech, Inc., for .well known.
+- [Veridical Tech, Inc. Auth API](https://apis.io/apis/spmos-ai/spmos-ai-auth-api/) — The Auth API from Veridical Tech, Inc., for auth.
+- [Veridical Tech, Inc. OAuth API](https://apis.io/apis/spmos-ai/spmos-ai-oauth-api/) — The Oauth API from Veridical Tech, Inc., for oauth.
+- [Veridical Tech, Inc. SPM Polaris Gateway API](https://apis.io/apis/spmos-ai/spmos-ai-spm-polaris-gateway-api/) — The SPM Polaris Gateway API from Veridical Tech, Inc., for spm polaris gateway.
 - [Veridical Tech, Inc. Chat Completions API](https://apis.io/apis/spmos-ai/spmos-ai-chat-completions-api/) — The Chat Completions API from Veridical Tech, Inc., for chat completions.
 
 ### Published properties
@@ -139,48 +142,59 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.6** — strong · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 47.0** — developing · rubric 0.46.3 · scored 2026-12-31
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 42.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 44.8 |
-| Developer ergonomics | 56.4 |
-| Access clarity | 48.5 |
+| Contract quality | 43.6 |
+| Contract governance | 22.0 |
+| Operational transparency | 47.6 |
+| Developer ergonomics | 50.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 43.0** — agent-ready (gated down from agent-native)
+**Agent readiness 32.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | documented (partial credit) |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
-| Agent Card | — |
+| Agent Card | flavored (partial credit) |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
 
-**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/spmos-ai/](https://apis.io/providers/spmos-ai/).
 
